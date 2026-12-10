@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "report_date": "2026-12-09",
-  "generated_at": "2026-12-09T11:13:55+00:00",
+  "report_date": "2026-12-10",
+  "generated_at": "2026-12-10T14:25:37+00:00",
   "title": "AI Industry Evidence Monitor",
   "method": "Deterministic, source-bound aggregation. No LLM-generated numeric assertions.",
   "cards": [
@@ -25,16 +25,16 @@
     },
     {
       "label": "Daily data source health",
-      "value": 32,
+      "value": 31,
       "suffix": "/32",
-      "period": "2026-12-09",
-      "delta": "0 failures · 0 awaiting setup",
+      "period": "2026-12-10",
+      "delta": "1 failures · 0 awaiting setup",
       "source_id": "collection_status",
       "description": "Only registered automatic sources, not all AI research websites."
     },
     {
       "label": "Core publication coverage",
-      "value": 843,
+      "value": 864,
       "suffix": " links",
       "period": "indexed archive",
       "delta": "11 publishers",
@@ -73,7 +73,7 @@
     {
       "kind": "coverage",
       "topic": "publications",
-      "title": "3433 indexed links; 843 from core publisher feeds",
+      "title": "3562 indexed links; 864 from core publisher feeds",
       "text": "Counts reflect the configured RSS/Atom feeds and article classifications, not global research investment or market demand. Source-mix changes can alter topic proportions.",
       "source_ids": [
         "article_index"
@@ -82,10 +82,10 @@
     {
       "kind": "proxy",
       "topic": "engineering",
-      "title": "github:sgl-project/sglang: +47 github.stars",
-      "text": "Between 2026-12-08 and 2026-12-09, this tracked platform measure changed from 39567 to 39614. This is not commercial adoption or company revenue.",
+      "title": "github:anthropics/claude-code: +187 github.stars",
+      "text": "Between 2026-12-09 and 2026-12-10, this tracked platform measure changed from 158598 to 158785. This is not commercial adoption or company revenue.",
       "source_ids": [
-        "github_sgl_project_sglang"
+        "github_anthropics_claude_code"
       ]
     },
     {
@@ -441,7 +441,7 @@
         },
         {
           "label": "deepseek",
-          "value": 0.2156,
+          "value": 0.1247,
           "n": 15
         },
         {
@@ -515,7 +515,7 @@
         },
         {
           "label": "deepseek",
-          "value": 3.704,
+          "value": 3.0,
           "n": 15
         },
         {
@@ -547,23 +547,23 @@
       "points": [
         {
           "label": "models-research",
-          "value": 202
+          "value": 208
         },
         {
           "label": "engineering",
-          "value": 151
+          "value": 154
         },
         {
           "label": "usage-agents",
-          "value": 144
+          "value": 148
         },
         {
           "label": "consumer",
-          "value": 128
+          "value": 132
         },
         {
           "label": "infrastructure",
-          "value": 80
+          "value": 81
         },
         {
           "label": "enterprise",
@@ -571,7 +571,7 @@
         },
         {
           "label": "policy",
-          "value": 37
+          "value": 38
         },
         {
           "label": "commercialization",
@@ -579,15 +579,15 @@
         },
         {
           "label": "capital",
-          "value": 14
+          "value": 15
         },
         {
           "label": "workforce",
           "value": 14
         }
       ],
-      "all_feed_total": 3433,
-      "core_total": 843,
+      "all_feed_total": 3562,
+      "core_total": 864,
       "publisher_count": 11,
       "caveat": "Core-feeds-only article counts are **coverage of configured feeds**. They are not an industry topic-share survey, and publisher publication volume varies."
     },
@@ -602,31 +602,31 @@
       "points": [
         {
           "label": "openclaw/openclaw",
-          "value": 395905
+          "value": 395965
         },
         {
           "label": "huggingface/transformers",
-          "value": 169799
+          "value": 169767
         },
         {
           "label": "anthropics/claude-code",
-          "value": 158598
+          "value": 158785
         },
         {
           "label": "langchain-ai/langchain",
-          "value": 150583
+          "value": 150614
         },
         {
           "label": "openai/codex",
-          "value": 137729
+          "value": 137856
         },
         {
           "label": "vllm-project/vllm",
-          "value": 98549
+          "value": 98598
         },
         {
           "label": "sgl-project/sglang",
-          "value": 39614
+          "value": 39657
         },
         {
           "label": "BestNathan/nession",
@@ -677,19 +677,6 @@
   "daily_changes": [
     {
       "source_id": "huggingface_models",
-      "entity_id": "huggingface:unsloth/Qwen4-35B-A3B-GGUF",
-      "metric_id": "huggingface.downloads",
-      "unit": "downloads",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 14430809,
-      "current": 19657794,
-      "absolute_change": 5226985,
-      "relative_change_pct": 36.22,
-      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
-    },
-    {
-      "source_id": "huggingface_models",
       "entity_id": "huggingface:google/electra-base-discriminator",
       "metric_id": "huggingface.downloads",
       "unit": "downloads",
@@ -699,6 +686,19 @@
       "current": 13648687,
       "absolute_change": -2019196,
       "relative_change_pct": -12.89,
+      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
+    },
+    {
+      "source_id": "huggingface_models",
+      "entity_id": "huggingface:unsloth/Qwen4-35B-A3B-GGUF",
+      "metric_id": "huggingface.downloads",
+      "unit": "downloads",
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 19657794,
+      "current": 22053345,
+      "absolute_change": 2395551,
+      "relative_change_pct": 12.19,
       "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
     },
     {
@@ -716,28 +716,15 @@
     },
     {
       "source_id": "huggingface_models",
-      "entity_id": "huggingface:autogluon/chronos-2",
-      "metric_id": "huggingface.downloads",
-      "unit": "downloads",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 103075739,
-      "current": 106869788,
-      "absolute_change": 3794049,
-      "relative_change_pct": 3.68,
-      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
-    },
-    {
-      "source_id": "huggingface_models",
       "entity_id": "huggingface:microsoft/Florence-2-base",
       "metric_id": "huggingface.downloads",
       "unit": "downloads",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 18326858,
-      "current": 17727628,
-      "absolute_change": -599230,
-      "relative_change_pct": -3.27,
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 17727628,
+      "current": 17132335,
+      "absolute_change": -595293,
+      "relative_change_pct": -3.36,
       "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
     },
     {
@@ -758,12 +745,25 @@
       "entity_id": "huggingface:BAAI/bge-large-en-v1.5",
       "metric_id": "huggingface.downloads",
       "unit": "downloads",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 15624312,
-      "current": 16016104,
-      "absolute_change": 391792,
-      "relative_change_pct": 2.51,
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 16016104,
+      "current": 16448854,
+      "absolute_change": 432750,
+      "relative_change_pct": 2.7,
+      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
+    },
+    {
+      "source_id": "huggingface_models",
+      "entity_id": "huggingface:autogluon/chronos-2",
+      "metric_id": "huggingface.downloads",
+      "unit": "downloads",
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 106869788,
+      "current": 109494176,
+      "absolute_change": 2624388,
+      "relative_change_pct": 2.46,
       "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
     },
     {
@@ -794,58 +794,6 @@
     },
     {
       "source_id": "huggingface_models",
-      "entity_id": "huggingface:google-bert/bert-base-uncased",
-      "metric_id": "huggingface.downloads",
-      "unit": "downloads",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 30780048,
-      "current": 30539820,
-      "absolute_change": -240228,
-      "relative_change_pct": -0.78,
-      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
-    },
-    {
-      "source_id": "huggingface_models",
-      "entity_id": "huggingface:sentence-transformers/all-mpnet-base-v2",
-      "metric_id": "huggingface.downloads",
-      "unit": "downloads",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 17383049,
-      "current": 17507966,
-      "absolute_change": 124917,
-      "relative_change_pct": 0.72,
-      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
-    },
-    {
-      "source_id": "huggingface_models",
-      "entity_id": "huggingface:openai/clip-vit-base-patch32",
-      "metric_id": "huggingface.downloads",
-      "unit": "downloads",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 16032087,
-      "current": 15922179,
-      "absolute_change": -109908,
-      "relative_change_pct": -0.69,
-      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
-    },
-    {
-      "source_id": "huggingface_models",
-      "entity_id": "huggingface:deepseek-ai/DeepSeek-V3.2",
-      "metric_id": "huggingface.downloads",
-      "unit": "downloads",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 14314978,
-      "current": 14411061,
-      "absolute_change": 96083,
-      "relative_change_pct": 0.67,
-      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
-    },
-    {
-      "source_id": "huggingface_models",
       "entity_id": "huggingface:BAAI/bge-reranker-v2-m3",
       "metric_id": "huggingface.downloads",
       "unit": "downloads",
@@ -859,28 +807,67 @@
     },
     {
       "source_id": "huggingface_models",
-      "entity_id": "huggingface:BAAI/bge-small-en-v1.5",
+      "entity_id": "huggingface:deepseek-ai/DeepSeek-V3.2",
       "metric_id": "huggingface.downloads",
       "unit": "downloads",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 40066706,
-      "current": 39846882,
-      "absolute_change": -219824,
-      "relative_change_pct": -0.55,
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 14411061,
+      "current": 14500063,
+      "absolute_change": 89002,
+      "relative_change_pct": 0.62,
       "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
     },
     {
       "source_id": "huggingface_models",
-      "entity_id": "huggingface:hexgrad/Kokoro-82M",
+      "entity_id": "huggingface:Comfy-Org/MiniMax-H3",
       "metric_id": "huggingface.downloads",
       "unit": "downloads",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 13691867,
-      "current": 13760582,
-      "absolute_change": 68715,
-      "relative_change_pct": 0.5,
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 33494946,
+      "current": 33300829,
+      "absolute_change": -194117,
+      "relative_change_pct": -0.58,
+      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
+    },
+    {
+      "source_id": "huggingface_models",
+      "entity_id": "huggingface:google-t5/t5-small",
+      "metric_id": "huggingface.downloads",
+      "unit": "downloads",
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 15285240,
+      "current": 15370078,
+      "absolute_change": 84838,
+      "relative_change_pct": 0.56,
+      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
+    },
+    {
+      "source_id": "huggingface_models",
+      "entity_id": "huggingface:openai/clip-vit-base-patch32",
+      "metric_id": "huggingface.downloads",
+      "unit": "downloads",
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 15922179,
+      "current": 15838280,
+      "absolute_change": -83899,
+      "relative_change_pct": -0.53,
+      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
+    },
+    {
+      "source_id": "huggingface_models",
+      "entity_id": "huggingface:BAAI/bge-small-en-v1.5",
+      "metric_id": "huggingface.downloads",
+      "unit": "downloads",
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 39846882,
+      "current": 39650205,
+      "absolute_change": -196677,
+      "relative_change_pct": -0.49,
       "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
     },
     {
@@ -898,15 +885,15 @@
     },
     {
       "source_id": "huggingface_models",
-      "entity_id": "huggingface:google-t5/t5-small",
+      "entity_id": "huggingface:google-bert/bert-base-uncased",
       "metric_id": "huggingface.downloads",
       "unit": "downloads",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 15217531,
-      "current": 15285240,
-      "absolute_change": 67709,
-      "relative_change_pct": 0.44,
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 30539820,
+      "current": 30400221,
+      "absolute_change": -139599,
+      "relative_change_pct": -0.46,
       "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
     },
     {
@@ -914,38 +901,12 @@
       "entity_id": "huggingface:openai-community/gpt2",
       "metric_id": "huggingface.downloads",
       "unit": "downloads",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 31503964,
-      "current": 31619609,
-      "absolute_change": 115645,
-      "relative_change_pct": 0.37,
-      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
-    },
-    {
-      "source_id": "huggingface_models",
-      "entity_id": "huggingface:jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
-      "metric_id": "huggingface.downloads",
-      "unit": "downloads",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 16015869,
-      "current": 16071789,
-      "absolute_change": 55920,
-      "relative_change_pct": 0.35,
-      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
-    },
-    {
-      "source_id": "huggingface_models",
-      "entity_id": "huggingface:Comfy-Org/MiniMax-H3",
-      "metric_id": "huggingface.downloads",
-      "unit": "downloads",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 33598381,
-      "current": 33494946,
-      "absolute_change": -103435,
-      "relative_change_pct": -0.31,
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 31619609,
+      "current": 31759213,
+      "absolute_change": 139604,
+      "relative_change_pct": 0.44,
       "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
     },
     {
@@ -953,51 +914,25 @@
       "entity_id": "huggingface:sentence-transformers/all-MiniLM-L6-v2",
       "metric_id": "huggingface.downloads",
       "unit": "downloads",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 151613019,
-      "current": 151141535,
-      "absolute_change": -471484,
-      "relative_change_pct": -0.31,
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 151141535,
+      "current": 150478232,
+      "absolute_change": -663303,
+      "relative_change_pct": -0.44,
       "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
     },
     {
       "source_id": "huggingface_models",
-      "entity_id": "huggingface:sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "entity_id": "huggingface:hexgrad/Kokoro-82M",
       "metric_id": "huggingface.downloads",
       "unit": "downloads",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 23412367,
-      "current": 23340980,
-      "absolute_change": -71387,
-      "relative_change_pct": -0.3,
-      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
-    },
-    {
-      "source_id": "huggingface_models",
-      "entity_id": "huggingface:cross-encoder/ms-marco-MiniLM-L6-v2",
-      "metric_id": "huggingface.downloads",
-      "unit": "downloads",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 50504474,
-      "current": 50367805,
-      "absolute_change": -136669,
-      "relative_change_pct": -0.27,
-      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
-    },
-    {
-      "source_id": "huggingface_models",
-      "entity_id": "huggingface:BAAI/bge-m3",
-      "metric_id": "huggingface.downloads",
-      "unit": "downloads",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 37661310,
-      "current": 37729722,
-      "absolute_change": 68412,
-      "relative_change_pct": 0.18,
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 13760582,
+      "current": 13816610,
+      "absolute_change": 56028,
+      "relative_change_pct": 0.41,
       "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
     },
     {
@@ -1005,12 +940,64 @@
       "entity_id": "huggingface:Qwen/Qwen3-4B-Instruct-2507",
       "metric_id": "huggingface.downloads",
       "unit": "downloads",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 17122867,
-      "current": 17094949,
-      "absolute_change": -27918,
-      "relative_change_pct": -0.16,
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 17094949,
+      "current": 17057274,
+      "absolute_change": -37675,
+      "relative_change_pct": -0.22,
+      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
+    },
+    {
+      "source_id": "huggingface_models",
+      "entity_id": "huggingface:BAAI/bge-m3",
+      "metric_id": "huggingface.downloads",
+      "unit": "downloads",
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 37729722,
+      "current": 37806658,
+      "absolute_change": 76936,
+      "relative_change_pct": 0.2,
+      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
+    },
+    {
+      "source_id": "huggingface_models",
+      "entity_id": "huggingface:jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+      "metric_id": "huggingface.downloads",
+      "unit": "downloads",
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 16071789,
+      "current": 16102389,
+      "absolute_change": 30600,
+      "relative_change_pct": 0.19,
+      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
+    },
+    {
+      "source_id": "huggingface_models",
+      "entity_id": "huggingface:argmaxinc/whisperkit-coreml",
+      "metric_id": "huggingface.downloads",
+      "unit": "downloads",
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 104469006,
+      "current": 104331280,
+      "absolute_change": -137726,
+      "relative_change_pct": -0.13,
+      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
+    },
+    {
+      "source_id": "github_anthropics_claude_code",
+      "entity_id": "github:anthropics/claude-code",
+      "metric_id": "github.stars",
+      "unit": "count",
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 158598,
+      "current": 158785,
+      "absolute_change": 187,
+      "relative_change_pct": 0.12,
       "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
     },
     {
@@ -1018,12 +1005,38 @@
       "entity_id": "github:sgl-project/sglang",
       "metric_id": "github.stars",
       "unit": "count",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 39567,
-      "current": 39614,
-      "absolute_change": 47,
-      "relative_change_pct": 0.12,
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 39614,
+      "current": 39657,
+      "absolute_change": 43,
+      "relative_change_pct": 0.11,
+      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
+    },
+    {
+      "source_id": "huggingface_models",
+      "entity_id": "huggingface:sentence-transformers/all-mpnet-base-v2",
+      "metric_id": "huggingface.downloads",
+      "unit": "downloads",
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 17507966,
+      "current": 17526691,
+      "absolute_change": 18725,
+      "relative_change_pct": 0.11,
+      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
+    },
+    {
+      "source_id": "huggingface_models",
+      "entity_id": "huggingface:cross-encoder/ms-marco-MiniLM-L6-v2",
+      "metric_id": "huggingface.downloads",
+      "unit": "downloads",
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 50367805,
+      "current": 50318700,
+      "absolute_change": -49105,
+      "relative_change_pct": -0.1,
       "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
     },
     {
@@ -1031,11 +1044,11 @@
       "entity_id": "github:openai/codex",
       "metric_id": "github.stars",
       "unit": "count",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 137612,
-      "current": 137729,
-      "absolute_change": 117,
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 137729,
+      "current": 137856,
+      "absolute_change": 127,
       "relative_change_pct": 0.09,
       "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
     },
@@ -1044,25 +1057,12 @@
       "entity_id": "github:vllm-project/vllm",
       "metric_id": "github.stars",
       "unit": "count",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 98461,
-      "current": 98549,
-      "absolute_change": 88,
-      "relative_change_pct": 0.09,
-      "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
-    },
-    {
-      "source_id": "github_anthropics_claude_code",
-      "entity_id": "github:anthropics/claude-code",
-      "metric_id": "github.stars",
-      "unit": "count",
-      "previous_period": "2026-12-08",
-      "current_period": "2026-12-09",
-      "previous": 158482,
-      "current": 158598,
-      "absolute_change": 116,
-      "relative_change_pct": 0.07,
+      "previous_period": "2026-12-09",
+      "current_period": "2026-12-10",
+      "previous": 98549,
+      "current": 98598,
+      "absolute_change": 49,
+      "relative_change_pct": 0.05,
       "caveat": "Same source/metric/entity; a change in platform reporting or selected model mix may affect comparability."
     }
   ],
@@ -1090,11 +1090,17 @@
   ],
   "health": {
     "registered_automatic": 32,
-    "successful": 32,
-    "failed": 0,
+    "successful": 31,
+    "failed": 1,
     "skipped_config": 0,
-    "failures": [],
-    "distinct_snapshot_days": 44
+    "failures": [
+      {
+        "source_id": "semianalysis",
+        "error": "RuntimeError: https://www.semianalysis.com/feed: RuntimeError HTTP Error 403: Forbidden",
+        "last_success_at": "2026-12-09T11:13:55+00:00"
+      }
+    ],
+    "distinct_snapshot_days": 45
   },
   "research_note": "Adoption surveys, API model list prices, selected repository popularity, and publisher article counts measure different populations and outcomes. No causal claims or cross-dataset market shares can be made without compatible denominators."
 }
