@@ -1,67 +1,67 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T06:13:03+00:00",
+  "generated_at": "2027-01-01T06:46:51+00:00",
   "sources": {
     "registered": 32,
-    "ok": 32,
-    "failed": 0,
+    "ok": 31,
+    "failed": 1,
     "waiting_for_configuration": 0,
     "stale": 0,
     "empty_feeds": 2
   },
   "records": {
-    "platform_daily": 12144,
+    "platform_daily": 12328,
     "historical_survey": 34,
     "sec_financial": 165,
-    "indexed_articles": 4713,
-    "immutable_raw_snapshots": 1356
+    "indexed_articles": 4810,
+    "immutable_raw_snapshots": 1372
   },
   "sources_detail": [
     {
       "source_id": "openai_news",
       "mode": "feed",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
-      "records": 59,
+      "records": 54,
       "age_days": 0.0,
-      "raw_path": "data/raw/immutable/openai_news-efedd5d55488dd11.xml.gz"
+      "raw_path": "data/raw/immutable/openai_news-b347cae2e882f483.xml.gz"
     },
     {
       "source_id": "deepmind_blog",
       "mode": "feed",
-      "status": "ok",
+      "status": "failed",
       "last_success_at": "2026-12-31T06:13:03+00:00",
       "freshness": "fresh",
-      "records": 14,
-      "age_days": 0.0,
-      "raw_path": "data/raw/immutable/deepmind_blog-f66b2890b0b554a9.xml.gz"
+      "records": 0,
+      "age_days": 1.0,
+      "raw_path": null
     },
     {
       "source_id": "huggingface_blog",
       "mode": "feed",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 26,
       "age_days": 0.0,
-      "raw_path": "data/raw/immutable/huggingface_blog-709423aabb8182fe.xml.gz"
+      "raw_path": "data/raw/immutable/huggingface_blog-db23ba7c34e62291.xml.gz"
     },
     {
       "source_id": "aws_ml_blog",
       "mode": "feed",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 20,
       "age_days": 0.0,
-      "raw_path": "data/raw/immutable/aws_ml_blog-f036e16c7a3ff2c6.xml.gz"
+      "raw_path": "data/raw/immutable/aws_ml_blog-fe88814eb7cbc5ad.xml.gz"
     },
     {
       "source_id": "microsoft_research",
       "mode": "feed",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 2,
       "age_days": 0.0,
@@ -71,7 +71,7 @@
       "source_id": "google_research",
       "mode": "feed",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 11,
       "age_days": 0.0,
@@ -81,27 +81,27 @@
       "source_id": "arxiv_ai",
       "mode": "feed",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 90,
       "age_days": 0.0,
-      "raw_path": "data/raw/immutable/arxiv_ai-6e9658fd576a7993.xml.gz"
+      "raw_path": "data/raw/immutable/arxiv_ai-1a5e35c53e2dd89d.xml.gz"
     },
     {
       "source_id": "simon_willison",
       "mode": "feed",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 30,
       "age_days": 0.0,
-      "raw_path": "data/raw/immutable/simon_willison-f6fc947bcdf1b8a6.xml.gz"
+      "raw_path": "data/raw/immutable/simon_willison-37cb06b34d908de0.xml.gz"
     },
     {
       "source_id": "anthropic_engineering",
       "mode": "feed",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 0,
       "age_days": 0.0,
@@ -111,9 +111,9 @@
       "source_id": "anthropic_research",
       "mode": "feed",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
-      "records": 17,
+      "records": 16,
       "age_days": 0.0,
       "raw_path": "data/raw/immutable/anthropic_research-7122d4a5b1d7fa96.xml.gz"
     },
@@ -121,9 +121,9 @@
       "source_id": "nvidia_blog",
       "mode": "feed",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
-      "records": 18,
+      "records": 10,
       "age_days": 0.0,
       "raw_path": "data/raw/immutable/nvidia_blog-116d6162db71a422.xml.gz"
     },
@@ -131,7 +131,7 @@
       "source_id": "google_ai_keyword",
       "mode": "feed",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 20,
       "age_days": 0.0,
@@ -141,7 +141,7 @@
       "source_id": "semianalysis",
       "mode": "feed",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 0,
       "age_days": 0.0,
@@ -151,117 +151,117 @@
       "source_id": "techcrunch_ai",
       "mode": "feed",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 20,
       "age_days": 0.0,
-      "raw_path": "data/raw/immutable/techcrunch_ai-e1b7319a7044dcf1.xml.gz"
+      "raw_path": "data/raw/immutable/techcrunch_ai-bafaea18dcb80461.xml.gz"
     },
     {
       "source_id": "github_openai_codex",
       "mode": "api",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 3,
       "age_days": 0.0,
-      "raw_path": "data/raw/immutable/github_openai_codex-52240b9a730fe365.json.gz"
+      "raw_path": "data/raw/immutable/github_openai_codex-fb2977e3dc889d98.json.gz"
     },
     {
       "source_id": "github_anthropics_claude_code",
       "mode": "api",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 3,
       "age_days": 0.0,
-      "raw_path": "data/raw/immutable/github_anthropics_claude_code-4b2ce4d4f0ed26c5.json.gz"
+      "raw_path": "data/raw/immutable/github_anthropics_claude_code-53496b0add1c8fae.json.gz"
     },
     {
       "source_id": "github_vllm_project_vllm",
       "mode": "api",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 3,
       "age_days": 0.0,
-      "raw_path": "data/raw/immutable/github_vllm_project_vllm-4ea4b35796b6cb7e.json.gz"
+      "raw_path": "data/raw/immutable/github_vllm_project_vllm-fc7d23467a3bd559.json.gz"
     },
     {
       "source_id": "github_sgl_project_sglang",
       "mode": "api",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 3,
       "age_days": 0.0,
-      "raw_path": "data/raw/immutable/github_sgl_project_sglang-a9796d2f4b427a1c.json.gz"
+      "raw_path": "data/raw/immutable/github_sgl_project_sglang-fadf170dffef768f.json.gz"
     },
     {
       "source_id": "github_huggingface_transformers",
       "mode": "api",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 3,
       "age_days": 0.0,
-      "raw_path": "data/raw/immutable/github_huggingface_transformers-068eff2f53e08f68.json.gz"
+      "raw_path": "data/raw/immutable/github_huggingface_transformers-6dc03bd7abc34bd2.json.gz"
     },
     {
       "source_id": "github_langchain_ai_langchain",
       "mode": "api",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 3,
       "age_days": 0.0,
-      "raw_path": "data/raw/immutable/github_langchain_ai_langchain-c16aeb5f787245e0.json.gz"
+      "raw_path": "data/raw/immutable/github_langchain_ai_langchain-3ba5320f01731196.json.gz"
     },
     {
       "source_id": "github_openclaw_openclaw",
       "mode": "api",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 3,
       "age_days": 0.0,
-      "raw_path": "data/raw/immutable/github_openclaw_openclaw-d002e5efe8991de9.json.gz"
+      "raw_path": "data/raw/immutable/github_openclaw_openclaw-dcd7fd5363063827.json.gz"
     },
     {
       "source_id": "github_bestnathan_nession",
       "mode": "api",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 3,
       "age_days": 0.0,
-      "raw_path": "data/raw/immutable/github_bestnathan_nession-dd6d79d02dffc60f.json.gz"
+      "raw_path": "data/raw/immutable/github_bestnathan_nession-0eb6c8acfa33bad5.json.gz"
     },
     {
       "source_id": "huggingface_models",
       "mode": "api",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 40,
       "age_days": 0.0,
-      "raw_path": "data/raw/immutable/huggingface_models-a5fe6564865fabc6.json.gz"
+      "raw_path": "data/raw/immutable/huggingface_models-3ba679cb7b4cc21a.json.gz"
     },
     {
       "source_id": "openrouter_models",
       "mode": "api",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 120,
       "age_days": 0.0,
-      "raw_path": "data/raw/immutable/openrouter_models-f11d9e422045c092.json.gz"
+      "raw_path": "data/raw/immutable/openrouter_models-f7377fb419374d90.json.gz"
     },
     {
       "source_id": "owid_business_ai_adoption",
       "mode": "dataset",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 30,
       "age_days": 0.0,
@@ -271,7 +271,7 @@
       "source_id": "eurostat_enterprise_ai_adoption",
       "mode": "dataset",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
       "records": 4,
       "age_days": 0.0,
@@ -281,9 +281,9 @@
       "source_id": "sec_msft_companyfacts",
       "mode": "financial",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
-      "records": 32,
+      "records": 28,
       "age_days": 0.0,
       "raw_path": "data/raw/immutable/sec_msft_companyfacts-8c1903c041f5c27e.json.gz"
     },
@@ -291,9 +291,9 @@
       "source_id": "sec_googl_companyfacts",
       "mode": "financial",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
-      "records": 28,
+      "records": 24,
       "age_days": 0.0,
       "raw_path": "data/raw/immutable/sec_googl_companyfacts-e4b7685f57b8d6fc.json.gz"
     },
@@ -301,9 +301,9 @@
       "source_id": "sec_amzn_companyfacts",
       "mode": "financial",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
-      "records": 21,
+      "records": 18,
       "age_days": 0.0,
       "raw_path": "data/raw/immutable/sec_amzn_companyfacts-acddb7c0a6973a1f.json.gz"
     },
@@ -311,9 +311,9 @@
       "source_id": "sec_meta_companyfacts",
       "mode": "financial",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
-      "records": 28,
+      "records": 24,
       "age_days": 0.0,
       "raw_path": "data/raw/immutable/sec_meta_companyfacts-f8e539cea9d36375.json.gz"
     },
@@ -321,9 +321,9 @@
       "source_id": "sec_nvda_companyfacts",
       "mode": "financial",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
-      "records": 24,
+      "records": 21,
       "age_days": 0.0,
       "raw_path": "data/raw/immutable/sec_nvda_companyfacts-7988499a02062e73.json.gz"
     },
@@ -331,14 +331,21 @@
       "source_id": "sec_orcl_companyfacts",
       "mode": "financial",
       "status": "ok",
-      "last_success_at": "2026-12-31T06:13:03+00:00",
+      "last_success_at": "2027-01-01T06:46:51+00:00",
       "freshness": "fresh",
-      "records": 32,
+      "records": 28,
       "age_days": 0.0,
       "raw_path": "data/raw/immutable/sec_orcl_companyfacts-715c9a7a161d9f14.json.gz"
     }
   ],
-  "warnings": [],
+  "warnings": [
+    {
+      "severity": "error",
+      "source_id": "deepmind_blog",
+      "type": "collection_failed",
+      "message": "RuntimeError: https://deepmind.google/blog/rss.xml: ParseError not well-formed (invalid token): line 1, column 0 | https://deepmind.com/blog/feed/basic/: ParseError not well-formed (invalid token): line 1, column 0"
+    }
+  ],
   "anomalies": [],
   "methodology": "Warnings flag potential quality issues, never overwrite original observations or replace unavailable values with zero.",
   "notes": [
